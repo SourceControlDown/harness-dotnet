@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>harness</AssemblyName>
+    <RootNamespace>Harness</RootNamespace>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <LangVersion>preview</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Anthropic.SDK" Version="3.*" />
+    <PackageReference Include="Spectre.Console" Version="0.*" />
+    <PackageReference Include="YamlDotNet" Version="16.*" />
+    <PackageReference Include="DotNetEnv" Version="3.*" />
+    <PackageReference Include="HtmlAgilityPack" Version="1.*" />
+    <PackageReference Include="Markdig" Version="0.*" />
+    <PackageReference Include="System.CommandLine" Version="2.0.0-beta*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="defaults/**">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>
